@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مسبحة صدقة جارية</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f0f8ff;
+    direction: rtl;
+    padding: 20px;
+  }
+  h1 { color: #064273; }
+  button {
+    font-size: 20px;
+    margin: 10px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: #064273;
+    color: white;
+    cursor: pointer;
+  }
+  button:hover { background-color: #0b5ea8; }
+  .counter { font-size: 24px; margin-top: 10px; color: #064273; }
+  .dua { margin-top: 30px; font-size: 20px; color: #064273; }
+</style>
+</head>
+<body>
+
+<h1>مسبحة صدقة جارية لروح المرحوم: عاطف محمد عبد المنعم سيد</h1>
+
+<button onclick="addCount('subhan')">سبحان الله</button>
+<div class="counter" id="subhan">0</div>
+
+<button onclick="addCount('hamd')">الحمد لله</button>
+<div class="counter" id="hamd">0</div>
+
+<button onclick="addCount('allah')">الله أكبر</button>
+<div class="counter" id="allah">0</div>
+
+<div class="dua">
+  اللهم اغفر له وارحمه واجعل قبره روضة من رياض الجنة
+</div>
+
+<script>
+let counts = { subhan: 0, hamd: 0, allah: 0 };
+function addCount(name) {
+  counts[name]++;
+  document.getElementById(name).innerText = counts[name];
+}
+</script>
+
+</body>
+</html>
